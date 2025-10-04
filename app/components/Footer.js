@@ -3,8 +3,9 @@ export default function Footer() {
     <section id="footer" className="mb-0 scroll-mt-24">
       <div className="space-y-6">
         <p className="text-slate-400 leading-relaxed">
-          I'm currently open to internship and freelance opportunities. Whether
-          it's a cool project or just to say hi, feel free to reach out!
+          I&apos;m currently open to internship and freelance opportunities.
+          Whether it&apos;s a cool project or just to say hi, feel free to reach
+          out!
         </p>
 
         {/* Resume link */}
@@ -54,7 +55,7 @@ export default function Footer() {
               rel="noopener noreferrer"
               className="text-cyan-500 hover:text-cyan-400 transition-colors"
             >
-              Brittany Chiang's portfolio website
+              Brittany Chiang&apos;s portfolio website
             </a>
             .
           </p>
