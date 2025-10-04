@@ -1,31 +1,40 @@
 export default function Skills() {
   const skills = {
     Languages: [
-      { name: "JavaScript", icon: "javascript" },
-      { name: "TypeScript", icon: "typescript" },
-      { name: "Python", icon: "python" },
-      { name: "Java", icon: "java" },
+      { name: "JavaScript", icon: "js", type: "skill" },
+      { name: "TypeScript", icon: "ts", type: "skill" },
+      { name: "Python", icon: "py", type: "skill" },
+      { name: "C++", icon: "cpp", type: "skill" },
     ],
     "Frameworks & Libraries": [
-      { name: "React", icon: "react" },
-      { name: "Next.js", icon: "nextdotjs" },
-      { name: "Node.js", icon: "nodedotjs" },
-      { name: "Express", icon: "express" },
-      { name: "Flutter", icon: "flutter" },
+      { name: "React", icon: "react", type: "skill" },
+      { name: "Next.js", icon: "nextjs", type: "skill" },
+      { name: "Node.js", icon: "nodejs", type: "skill" },
+      { name: "Express", icon: "express", type: "skill" },
+      { name: "RN + Expo", icon: "expo", type: "simple" }, // Using Simple Icons
     ],
     "Tools & Technologies": [
-      { name: "Git", icon: "git" },
-      { name: "VS Code", icon: "visualstudiocode" },
-      { name: "Firebase", icon: "firebase" },
-      { name: "MongoDB", icon: "mongodb" },
-      { name: "PostgreSQL", icon: "postgresql" },
-      { name: "Docker", icon: "docker" },
+      { name: "Git", icon: "git", type: "skill" },
+      { name: "VS Code", icon: "vscode", type: "skill" },
+      { name: "Firebase", icon: "firebase", type: "skill" },
+      { name: "MongoDB", icon: "mongodb", type: "skill" },
+      { name: "Supabase", icon: "supabase", type: "skill" },
+      { name: "MySQL", icon: "mysql", type: "skill" },
     ],
     Others: [
-      { name: "Tailwind CSS", icon: "tailwindcss" },
-      { name: "Supabase", icon: "supabase" },
-      { name: "GraphQL", icon: "graphql" },
+      { name: "Tailwind CSS", icon: "tailwind", type: "skill" },
+      { name: "n8n", icon: "n8n", type: "simple" },
+      { name: "Canva", icon: "canva", type: "simple" },
     ],
+  };
+
+  const getIconUrl = (skill) => {
+    if (skill.type === "simple") {
+      // Simple Icons CDN for missing icons
+      return `https://cdn.simpleicons.org/${skill.icon}/cbd5e1`;
+    }
+    // Skill Icons CDN (default)
+    return `https://skillicons.dev/icons?i=${skill.icon}`;
   };
 
   return (
@@ -46,7 +55,7 @@ export default function Skills() {
               {items.map((skill, index) => (
                 <span
                   key={index}
-                  className="px-3 py-1.5 text-sm rounded-lg transition-all duration-300 hover:scale-105 flex items-center gap-2"
+                  className="px-3 py-1.5 text-sm rounded-lg transition-all duration-300 hover:scale-105 flex items-center gap-2 cursor-pointer"
                   style={{
                     background: "rgba(30, 41, 59, 0.4)",
                     backdropFilter: "blur(8px)",
@@ -56,7 +65,7 @@ export default function Skills() {
                   }}
                 >
                   <img
-                    src={`https://cdn.simpleicons.org/${skill.icon}/64748b`}
+                    src={getIconUrl(skill)}
                     alt={skill.name}
                     className="w-4 h-4"
                   />

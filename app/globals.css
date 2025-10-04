@@ -38,3 +38,27 @@ body {
 ::-webkit-scrollbar-thumb:hover {
   background-color: #525252;
 }
+
+.fade-overlay::before {
+  content: "";
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 80px;
+  background: linear-gradient(to bottom, #1a1a1a 0%, transparent 100%);
+  pointer-events: none;
+  z-index: 50;
+}
+
+.fade-overlay::after {
+  content: "";
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 80px;
+  background: linear-gradient(to top, #1a1a1a 0%, transparent 100%);
+  pointer-events: none;
+  z-index: 50;
+}

@@ -9,26 +9,36 @@ export default function About() {
 
       <div className="space-y-4 text-slate-400 leading-relaxed">
         <p>
-          Hi! I'm a{" "}
-          <span className="text-slate-100 font-medium">B.Tech student</span>{" "}
-          passionate about creating clean, responsive applications that solve
-          real-world problems. My journey in tech has been driven by curiosity
-          and a love for building things that make a difference[web:45].
+          Hey! I'm{" "}
+          <span className="text-slate-100 font-medium">Adityan Rai</span>, a{" "}
+          <span className="text-slate-100 font-medium">B.Tech student</span> who
+          loves building meaningful digital experiences that combine creativity,
+          usability, and smart technology. I’m passionate about creating apps
+          that don’t just look great — but actually make a difference.
         </p>
+
         <p>
-          I specialize in{" "}
-          <span className="text-slate-100 font-medium">web development</span>{" "}
-          with technologies like React, Next.js, and Node.js, while also
-          exploring the exciting world of{" "}
-          <span className="text-slate-100 font-medium">Machine Learning</span>{" "}
-          and AI. Each project I work on is an opportunity to learn something
-          new and push my boundaries[web:47].
+          My main focus is on{" "}
+          <span className="text-slate-100 font-medium">web development</span>,
+          working with tools like React, Next.js, Node.js, and Express.
+          Recently, I’ve been exploring
+          <span className="text-slate-100 font-medium">
+            {" "}
+            Artificial Intelligence and LLMs
+          </span>{" "}
+          — integrating AI-driven features into real-world projects to make them
+          more powerful and adaptive.
         </p>
+
         <p>
-          When I'm not coding, I enjoy learning new technologies, contributing
-          to open-source projects, and staying up-to-date with the latest trends
-          in software development. I believe in writing code that's not just
-          functional, but also maintainable and scalable[web:47].
+          Outside of coding, you’ll usually find me learning about new
+          frameworks, polishing my DSA skills, or experimenting with design
+          ideas for better UI/UX. I believe in writing code that’s
+          <span className="text-slate-100 font-medium">
+            {" "}
+            clean, scalable, and built to last
+          </span>
+          .
         </p>
       </div>
     </section>
