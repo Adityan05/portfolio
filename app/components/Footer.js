@@ -1,12 +1,6 @@
-export default function Contact() {
+export default function Footer() {
   return (
-    <section id="contact" className="mb-24 scroll-mt-24">
-      {/* Section Heading */}
-      <h2 className="text-sm font-bold text-slate-100 uppercase tracking-widest mb-8 flex items-center">
-        <span className="mr-3">📬</span>
-        CONTACT
-      </h2>
-
+    <section id="footer" className="mb-24 scroll-mt-24">
       <div className="space-y-6">
         <p className="text-slate-400 leading-relaxed">
           I'm currently open to internship and freelance opportunities. Whether
@@ -50,7 +44,7 @@ export default function Contact() {
               href="https://brittanychiang.com/"
               target="_blank"
               rel="noopener noreferrer"
-              className="text-cyan-300 hover:text-cyan-200 transition-colors font-medium"
+              className="text-cyan-500 hover:text-cyan-400 transition-colors "
             >
               Brittany Chiang's portfolio website
             </a>
