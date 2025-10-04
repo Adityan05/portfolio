@@ -1,5 +1,9 @@
 @import "tailwindcss";
 
+:root {
+  --font-inter: "Inter", sans-serif;
+}
+
 html {
   scroll-behavior: smooth;
 }
@@ -7,6 +11,14 @@ html {
 body {
   background-color: #1a1a1a;
   color: #f1f5f9;
+  font-family: var(--font-inter);
+  letter-spacing: -0.011em;
+}
+
+/* Improve text rendering */
+* {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
 }
 
 /* Custom scrollbar for webkit browsers */
