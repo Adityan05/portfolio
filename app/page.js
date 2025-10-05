@@ -27,18 +27,18 @@ export default function Home() {
             {/* Mobile Header - Only visible on mobile */}
             <div className="lg:hidden py-12">
               <h1 className="text-4xl md:text-5xl font-bold text-slate-100 mb-2">
-                Your Name
+                Adityan Rai
               </h1>
               <h2 className="text-xl font-medium text-slate-300 mb-4">
                 B.Tech Student & Developer
               </h2>
               <p className="text-slate-400 text-base mb-6">
-                I build accessible, pixel-perfect digital experiences for the
-                web.
+                I build intelligent, user-focused web apps that blend design
+                with real-world impact.
               </p>
 
               {/* Social Links for Mobile */}
-              <div className="flex space-x-6">
+              <div className="flex space-x-8 content-center justify-center ">
                 <a
                   href="https://github.com/Adityan05"
                   target="_blank"

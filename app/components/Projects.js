@@ -90,7 +90,7 @@ export default function Projects() {
               {project.tech.map((tech, techIndex) => (
                 <span
                   key={techIndex}
-                  className="px-2.5 py-0.5 text-xs font-medium rounded-full bg-cyan-400/10 text-cyan-300 border border-cyan-400/20"
+                  className="px-2.5 py-0.5 text-xs font-medium rounded-full bg-cyan-400/10 text-cyan-300 border border-cyan-400/20 "
                 >
                   {tech}
                 </span>

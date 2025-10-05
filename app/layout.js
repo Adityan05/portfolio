@@ -8,8 +8,8 @@ const inter = Inter({
 });
 
 export const metadata = {
-  title: "Your Name - Portfolio",
-  description: "B.Tech Student | Web Developer | ML Enthusiast",
+  title: "Adityan Rai - Portfolio",
+  description: "B.Tech Student | Developer ",
 };
 
 export default function RootLayout({ children }) {

@@ -8,9 +8,9 @@ export default function Footer() {
           out!
         </p>
 
-        {/* Resume link */}
+        {/* Résumé link */}
         <span className="inline-flex items-center text-slate-600 cursor-not-allowed opacity-50">
-          See my Resume
+          See my Résumé
           <svg
             className="inline-block h-4 w-4 shrink-0 ml-2"
             xmlns="http://www.w3.org/2000/svg"
@@ -30,7 +30,7 @@ export default function Footer() {
           rel="noopener noreferrer"
           className="inline-flex items-center text-slate-300 hover:text-white hover:underline underline-offset-4  decoration-2 text-lg transition-all duration-300 group"
         >
-          See my Resume
+          See my Résumé
           <svg
             className="inline-block h-4 w-4 shrink-0 transition-transform group-hover:translate-x-1 group-hover:-translate-y-1 ml-2"
             xmlns="http://www.w3.org/2000/svg"

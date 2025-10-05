@@ -1,7 +1,6 @@
 "use client";
 import { FaGithub, FaLinkedin } from "react-icons/fa";
 import { MdOutlineEmail } from "react-icons/md";
-
 import { useState, useEffect } from "react";
 
 export default function Sidebar() {
