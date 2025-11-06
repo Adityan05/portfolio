@@ -1,6 +1,10 @@
 export default function Footer() {
   return (
-    <section id="footer" className="mb-0 scroll-mt-24">
+    // <section id="footer" className="mb-0 scroll-mt-24">
+      <section
+  id="footer"
+  className="mt-16 mb-16 sm:mb-0 scroll-mt-24"
+>
       <div className="space-y-6">
         <p className="text-slate-400 leading-relaxed">
           I&apos;m currently open to internship and freelance opportunities.
@@ -9,7 +13,7 @@ export default function Footer() {
         </p>
 
         {/* Résumé link */}
-        <span className="inline-flex items-center text-slate-600 cursor-not-allowed opacity-50">
+        {/* <span className="inline-flex items-center text-slate-600 cursor-not-allowed opacity-50">
           See my Résumé
           <svg
             className="inline-block h-4 w-4 shrink-0 ml-2"
@@ -23,9 +27,9 @@ export default function Footer() {
               clipRule="evenodd"
             />
           </svg>
-        </span>
-        {/* <a
-          href="#"
+        </span> */}
+        <a
+          href="resume.pdf"
           target="_blank"
           rel="noopener noreferrer"
           className="inline-flex items-center text-slate-300 hover:text-white hover:underline underline-offset-4  decoration-2 text-lg transition-all duration-300 group"
@@ -43,9 +47,9 @@ export default function Footer() {
               clipRule="evenodd"
             />
           </svg>
-        </a> */}
+        </a>
 
-        {/* Design Credit */}
+        {/* Design Credit
         <div className="pt-8 border-t border-slate-800">
           <p className="text-sm text-slate-400 leading-relaxed">
             This portfolio design is inspired by{" "}
@@ -59,7 +63,7 @@ export default function Footer() {
             </a>
             .
           </p>
-        </div>
+        </div> */}
       </div>
     </section>
   );

@@ -4,6 +4,13 @@ import { FaGithub } from "react-icons/fa";
 export default function Projects() {
   const projects = [
     {
+      name: "AI Resume Analyzer",
+      description:"Developed an AI-driven resume analysis tool leveraging NLP and the Gemini API to extract skills, assess relevance, and provide actionable feedback. Implemented full-stack functionality using Next.js with an interactive and responsive interface.",
+      tech: ["Next.js", "Supabase", "React", "Tailwind CSS","Gemini API"],
+      live: "https://resumio.adityancodes.me/",
+      github: "https://github.com/Adityan05/ai-resume-analyzer",
+    },
+    {
       name: "Public API Explorer",
       description:
         "Web application for discovering and testing public APIs. Features include search, favorites, and interactive API testing interface.",
