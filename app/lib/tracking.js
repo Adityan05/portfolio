@@ -148,11 +148,25 @@ async function getIspByIp(ip) {
 }
 
 function formatTimestamp(date = new Date()) {
-  const day = String(date.getDate()).padStart(2, "0");
-  const month = date.toLocaleString("en-US", { month: "long" });
-  const year = date.getFullYear();
-  const hours = String(date.getHours()).padStart(2, "0");
-  const minutes = String(date.getMinutes()).padStart(2, "0");
+  const parts = new Intl.DateTimeFormat("en-GB", {
+    timeZone: "Asia/Kolkata",
+    hour: "2-digit",
+    minute: "2-digit",
+    hour12: false,
+    day: "2-digit",
+    month: "long",
+    year: "numeric",
+  }).formatToParts(date);
+
+  const partValue = (type) =>
+    parts.find((part) => part.type === type)?.value || "";
+
+  const hours = partValue("hour");
+  const minutes = partValue("minute");
+  const day = partValue("day");
+  const month = partValue("month");
+  const year = partValue("year");
+
   return `${hours}:${minutes} ${day} ${month} ${year}`;
 }
 
