@@ -88,7 +88,7 @@ export default function Home() {
             </a>
           </div>
           <a
-            href="/resume01.pdf"
+            href="/resume-01.pdf"
             target="_blank"
             rel="noreferrer"
             className="rounded-md bg-white px-4 py-1.5 font-headline text-sm font-semibold text-black transition-all hover:soft-glow md:px-5 md:py-2 md:text-base"
