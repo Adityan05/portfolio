@@ -38,6 +38,16 @@ export const PROJECTS = [
     github: "https://github.com/Adityan05/wisp",
   },
   {
+    category: "Real-Time Communication",
+    title: "LineChat - Real-Time Chat Platform",
+    description:
+      "Real-time chat application that allows users to create or join rooms using unique room codes. Built with Socket.IO for instant messaging and deployed with a React frontend and Express backend.",
+    tech: ["React", "Express", "Socket.IO", "Tailwind CSS", "Vercel", "Render"],
+    mainImage: "/linechat-thumbnail.png",
+    live: "https://linechat-six.vercel.app/",
+    github: "https://github.com/Adityan05/linechat",
+  },
+  {
     category: "Developer Tooling",
     title: "Public API Explorer",
     description:
