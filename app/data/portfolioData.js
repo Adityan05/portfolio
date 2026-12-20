@@ -1,91 +1,54 @@
 export const ABOUT_TEXT = [
-  "Hey! I'm Adityan Rai, a B.Tech student who loves building meaningful digital experiences that combine creativity and usability.",
-  "My focus is web development with React, Next.js, Node.js, and Express, while actively exploring AI and LLM-powered features for real-world products.",
-  "I spend time improving DSA, experimenting with UI/UX, and writing clean, scalable code that is built to last.",
+  "I’m Adityan Rai, a final-year B.Tech student. I like building products that are useful and easy to navigate.",
+  "I work with React, Next.js, Node.js, and Express. Lately I’ve been exploring how to make LLM features more reliable, from validating structured responses to testing them against real resumes.",
+  "Outside of these projects, I practice data structures and algorithms, experiment with UI and UX, and look for ways to keep my code easy to maintain.",
 ];
 
 export const PROJECTS = [
   {
-    category: "AI + Web Platform",
-    title: "Resumio - AI-powered Resume Analyzer",
+    title: "Resumio",
     description:
-      "AI-powered resume analyzer that extracts skills and matches resumes to job descriptions using the Gemini API.",
-    tech: [
-      "React",
-      "Express",
-      "Supabase PostgreSQL",
-      "Prisma",
-      "Tailwind CSS",
-      "Gemini API",
-    ],
+      "Compares resumes with job descriptions and suggests improvements. I checked the AI-generated reports for consistency and tested the analysis on 50+ resumes.",
     mainImage: "/resumio-thumbnail.png",
-    live: "https://resumio.adityancodes.me/",
+    alt: "Resumio’s PDF upload and job description matcher",
+    // Former custom domain https://resumio.adityancodes.me/ no longer resolves.
+    live: "https://resumio-vert.vercel.app/",
     github: "https://github.com/Adityan05/resumio",
   },
   {
-    category: "File Sharing",
-    title: "Wisp - Anonymous File Sharing Platform",
+    title: "Wisp",
     description:
-      "Secure anonymous file-sharing platform with time-bound access codes. Uses Supabase PostgreSQL and Object Storage.",
-    tech: [
-      "Next.js",
-      "Supabase PostgreSQL",
-      "Supabase Storage",
-      "Tailwind CSS",
-    ],
+      "Shares files anonymously through temporary access codes. I built automatic expiration and access controls for 150+ uploads.",
     mainImage: "/wisp-thumbnail.png",
+    alt: "Wisp’s upload and download interface for temporary file sharing",
     live: "https://wisp-pied.vercel.app/",
     github: "https://github.com/Adityan05/wisp",
   },
   {
-    category: "Real-Time Communication",
-    title: "LineChat - Real-Time Chat Platform",
+    title: "LineChat",
     description:
-      "Real-time chat application that allows users to create or join rooms using unique room codes. Built with Socket.IO for instant messaging and deployed with a React frontend and Express backend.",
-    tech: ["React", "Express", "Socket.IO", "Tailwind CSS", "Vercel", "Render"],
+      "Lets people join private chat rooms with a six-digit code. I deployed the client and server separately and measured 85 ms average message latency in production.",
     mainImage: "/linechat-thumbnail.png",
+    alt: "LineChat room with messages from several participants",
     live: "https://linechat-six.vercel.app/",
     github: "https://github.com/Adityan05/linechat",
   },
   {
-    category: "Developer Tooling",
     title: "Public API Explorer",
     description:
-      "Web application for discovering and testing public APIs. Features include search, favorites, and interactive API testing interface.",
-    tech: ["Next.js", "Supabase", "React", "Tailwind CSS"],
+      "A searchable collection of public APIs. Developers can save favorites and test requests directly in the browser without setting up a separate client.",
     mainImage: "/apiexplorer-thumbnail.png",
+    alt: "Public API Explorer showing live cryptocurrency, weather, and air quality data",
     live: "https://public-api-explorer.vercel.app/",
     github: "https://github.com/Adityan05/public-api-explorer",
   },
+  {
+    title: "Open in Brave",
+    description:
+      "A Chrome extension for Windows that opens links or the current tab in Brave from the right-click menu. It preserves the full URL, including query parameters and video timestamps.",
+    mainImage: "/open-in-brave.png",
+    alt: "Chrome’s link menu showing Open in Brave below Copy link address",
+    install: "https://github.com/Adityan05/open-in-brave#install",
+    github: "https://github.com/Adityan05/open-in-brave",
+  },
 ];
-
-export const SKILL_GROUPS = {
-  "Core Languages": [
-    { name: "JavaScript", icon: "javascript" },
-    { name: "Python", icon: "python" },
-    { name: "C++", icon: "cpp" },
-  ],
-  "Frontend Development": [
-    { name: "React", icon: "react" },
-    { name: "Next.js", icon: "nextjs" },
-    { name: "Tailwind CSS", icon: "tailwind" },
-    { name: "HTML", icon: "html" },
-    { name: "CSS", icon: "css" },
-  ],
-  "Backend & Databases": [
-    { name: "Node.js", icon: "nodejs" },
-    { name: "Express", icon: "express" },
-    { name: "PostgreSQL", icon: "postgres" },
-    { name: "MySQL", icon: "mysql" },
-    { name: "Supabase", icon: "supabase" },
-    { name: "Prisma", icon: "prisma" },
-  ],
-  "AI & Developer Tools": [
-    { name: "Git", icon: "git" },
-    { name: "Docker", icon: "docker" },
-    { name: "Postman", icon: "postman" },
-    { name: "Vercel", icon: "vercel" },
-  ],
-};
-
-export const SKILLS_FLAT = Object.values(SKILL_GROUPS).flat();

@@ -1,45 +1,51 @@
-import { JetBrains_Mono, Manrope, Space_Grotesk } from "next/font/google";
-import SmoothScrollProvider from "./components/SmoothScrollProvider";
+import localFont from "next/font/local";
+import { site } from "./data/site";
 import "./globals.css";
 
-const headlineFont = Space_Grotesk({
-  variable: "--font-headline",
-  subsets: ["latin"],
+const GeistSans = localFont({
+  src: "../node_modules/@fontsource-variable/geist/files/geist-latin-wght-normal.woff2",
+  variable: "--font-geist-sans",
+  weight: "100 900",
+  display: "swap",
 });
 
-const bodyFont = Manrope({
-  variable: "--font-body",
-  subsets: ["latin"],
+const GeistMono = localFont({
+  src: "../node_modules/@fontsource-variable/geist-mono/files/geist-mono-latin-wght-normal.woff2",
+  variable: "--font-geist-mono",
+  weight: "100 900",
+  display: "swap",
+  adjustFontFallback: false,
+  fallback: ["ui-monospace", "monospace"],
 });
 
-const monoFont = JetBrains_Mono({
-  variable: "--font-mono",
-  subsets: ["latin"],
-});
-
-const metadataBaseUrl =
-  process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000";
+const title = `${site.name} | ${site.role} Portfolio`;
+const images = [{ url: "/og-image.png", alt: "Adityan Rai’s portfolio" }];
 
 export const metadata = {
-  metadataBase: new URL(metadataBaseUrl),
-  title: "Adityan Rai | Portfolio",
-  description: "Full stack developer portfolio with AI-powered web projects.",
+  metadataBase: new URL(site.url),
+  title,
+  description: site.description,
+  authors: [{ name: site.name, url: site.url }],
+  creator: site.name,
+  alternates: { canonical: site.url },
   icons: {
     icon: "/favicon.ico",
     shortcut: "/favicon.ico",
     apple: "/favicon.ico",
   },
   openGraph: {
-    title: "Adityan Rai | Portfolio",
-    description: "Full stack developer portfolio with AI-powered web projects.",
-    images: ["/og-image.png"],
+    title,
+    description: site.description,
+    siteName: site.name,
+    url: site.url,
+    images,
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Adityan Rai | Portfolio",
-    description: "Full stack developer portfolio with AI-powered web projects.",
-    images: ["/og-image.png"],
+    title,
+    description: site.description,
+    images,
   },
 };
 
@@ -47,11 +53,19 @@ export default function RootLayout({ children }) {
   return (
     <html
       lang="en"
-      className={`${headlineFont.variable} ${bodyFont.variable} ${monoFont.variable} h-full antialiased`}
+      className={`${GeistSans.variable} ${GeistMono.variable}`}
+      suppressHydrationWarning
     >
-      <body className="min-h-full flex flex-col">
-        <SmoothScrollProvider>{children}</SmoothScrollProvider>
-      </body>
+      <head>
+        <script dangerouslySetInnerHTML={{ __html: `
+          try {
+            if (localStorage.getItem("theme") === "light") {
+              document.documentElement.dataset.theme = "light";
+            }
+          } catch {}
+        ` }} />
+      </head>
+      <body>{children}</body>
     </html>
   );
 }
